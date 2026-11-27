@@ -1,0 +1,23 @@
+# Models
+*.h5
+*.safetensors
+*.pkl
+*.pt
+*.pth
+
+# Datasets
+*.csv
+*.zip
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Project data folders
+data/
+virtual_companion/data/
+
+# Model folders
+model/empathy_model_v2/
